@@ -1,4 +1,5 @@
-# PMSE
+# PMSE (old version)
+# You can find the latest version in /c an /js folders
 Pretty Modular Symetric Encryption (PMSE)
 
 Web demo of PMSE:  http://blocksnet.free.fr/PMSE/
